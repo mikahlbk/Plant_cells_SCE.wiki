@@ -3,4 +3,4 @@
 
 [Simulation 1, Morse nodes far away from membrane ends](https://drive.google.com/open?id=0B6IbUk6dc3cgRS11UDFaUk0xY0E)
 
-[Simulation 2, Same as simulation one but with more steps](https://drive.google.com/open?id=0B6IbUk6dc3cgZDU4bG11WXVTaTA)
+[Simulation 2, Same as simulation #1 but with more steps](https://drive.google.com/open?id=0B6IbUk6dc3cgZDU4bG11WXVTaTA)
