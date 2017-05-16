@@ -1,5 +1,5 @@
 # Links to Current Simulations
-[Morse Potential Simulation, 20 nodes](https://drive.google.com/open?id=0B6IbUk6dc3cgZHRDMDRlM1BNM00)
+[Morse Potential Simulation, 10 nodes interacting](https://drive.google.com/open?id=0B6IbUk6dc3cgZHRDMDRlM1BNM00)
 
 [Cell with Cytoplasm, Internal nodes added ONLY & system reaches equilibrium](https://drive.google.com/open?id=0B6IbUk6dc3cgUDhaVmNnd2MtTnM)
 
